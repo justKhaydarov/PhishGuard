@@ -1,0 +1,49 @@
+{
+  "description": "PhishGuard Training Data - Sample Dataset",
+  "version": "1.0",
+  "labels": {
+    "0": "Safe",
+    "1": "Suspicious", 
+    "2": "Phishing"
+  },
+  "data": [
+    {"url": "https://www.google.com", "label": 0},
+    {"url": "https://www.amazon.com/products/electronics", "label": 0},
+    {"url": "https://github.com/user/repo", "label": 0},
+    {"url": "https://www.microsoft.com/en-us/windows", "label": 0},
+    {"url": "https://stackoverflow.com/questions", "label": 0},
+    {"url": "https://www.youtube.com/watch?v=abc123", "label": 0},
+    {"url": "https://www.linkedin.com/in/username", "label": 0},
+    {"url": "https://www.reddit.com/r/programming", "label": 0},
+    {"url": "https://www.wikipedia.org/wiki/Main_Page", "label": 0},
+    {"url": "https://www.netflix.com/browse", "label": 0},
+    
+    {"url": "http://login-secure-bank.com/verify", "label": 1},
+    {"url": "http://account-update-required.net/login", "label": 1},
+    {"url": "https://secure-paypal-verify.xyz/account", "label": 1},
+    {"url": "http://microsoft-support-helpdesk.online/fix", "label": 1},
+    {"url": "http://www.amazon-deals-today.click/offer", "label": 1},
+    {"url": "http://bit.ly/suspicious-redirect", "label": 1},
+    {"url": "http://192.168.1.100/webmail", "label": 1},
+    {"url": "http://mail.company.suspicious-domain.ml", "label": 1},
+    {"url": "https://free-gift-cards-winner.gq/claim", "label": 1},
+    {"url": "http://banking-secure-login.tk/auth", "label": 1},
+    
+    {"url": "http://paypa1-secure.com/signin/verify-account?id=123456", "label": 2},
+    {"url": "http://192.168.1.1/paypal/login.php", "label": 2},
+    {"url": "http://www.arnazon.com/account/verify", "label": 2},
+    {"url": "http://g00gle-account-verify.xyz/login", "label": 2},
+    {"url": "http://secure.microsoft.login-verify.ml/account", "label": 2},
+    {"url": "http://netflix-payment-update.gq/billing", "label": 2},
+    {"url": "http://apple-id-locked.tk/unlock?user=victim@email.com", "label": 2},
+    {"url": "http://bank0famerica-secure.pw/verify-identity", "label": 2},
+    {"url": "http://facebook-security-check.cf/confirm", "label": 2},
+    {"url": "http://instagram-verify-account.ga/login.php?redirect=http://malware.com", "label": 2},
+    {"url": "http://xn--pypal-4ve.com/signin", "label": 2},
+    {"url": "http://chase-bank-secure.xyz/online/verify?ssn=true", "label": 2},
+    {"url": "http://wells-fargo-alert.ml/urgent-action-required", "label": 2},
+    {"url": "http://amex-card-suspended.tk/reactivate", "label": 2},
+    {"url": "http://dropbox-share.xyz/download.exe", "label": 2}
+  ],
+  "instructions": "Add more labeled URLs to improve model accuracy. Label 0=Safe, 1=Suspicious, 2=Phishing"
+}
